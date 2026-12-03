@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdulhaliim Ibrahim Oko — Mobile &amp; Web Developer</title>
+<meta name="description" content="Mobile & web developer (Flutter, Supabase, Firebase). Shipped apps with 1,000+ users, a live-class platform for 120+ students and a paid SaaS. Open to remote roles.">
+<meta property="og:title" content="Abdulhaliim Ibrahim Oko — Mobile & Web Developer">
+<meta property="og:description" content="Flutter · Supabase · Firebase. Shipped apps with 1,000+ users, a live-class platform for 120+ students and a paid SaaS.">
+<meta property="og:image" content="assets/zulal-site.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #10231b;
+    --ink-2: #3c5248;
+    --muted: #6b7d74;
+    --bg: #f7f4ec;
+    --card: #ffffff;
+    --line: #e4ded0;
+    --green: #0d5c3f;
+    --green-2: #127a54;
+    --gold: #c69a3a;
+    --gold-soft: #f3e7c9;
+    --radius: 18px;
+    --shadow: 0 1px 2px rgba(16,35,27,.06), 0 10px 30px -12px rgba(16,35,27,.18);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+  /* Nav */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(247,244,236,.86); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; text-decoration: none; letter-spacing: -.2px; }
+  .mono { width: 34px; height: 34px; border-radius: 10px; background: var(--green); color: var(--gold-soft); display: grid; place-items: center; font-size: 14px; font-weight: 800; }
+  .navlinks { display: flex; gap: 26px; align-items: center; font-size: 15px; font-weight: 500; }
+  .navlinks a { text-decoration: none; color: var(--ink-2); }
+  .navlinks a:hover { color: var(--green); }
+  .navlinks a.btn-primary, .navlinks a.btn-primary:hover { color: #fff; }
+  .browser img.rtl { object-position: top right; }
+  .tree { overflow-x: auto; }
+  html, body { overflow-x: hidden; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 999px; font-weight: 700; font-size: 15px; text-decoration: none; transition: transform .15s ease, background .15s ease; border: 1.5px solid transparent; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-primary { background: var(--green); color: #fff; }
+  .btn-primary:hover { background: var(--green-2); }
+  .btn-ghost { border-color: var(--ink); color: var(--ink); }
+  .btn-sm { padding: 8px 16px; font-size: 14px; }
+
+  /* Hero */
+  .hero { padding: 84px 0 56px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; right: -180px; top: -120px; width: 560px; height: 560px; border-radius: 50%; border: 70px solid var(--gold-soft); opacity: .7; z-index: -1; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--green); background: #e3efe8; padding: 6px 14px; border-radius: 999px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: #1fa36b; box-shadow: 0 0 0 4px rgba(31,163,107,.18); }
+  h1 { font-size: clamp(38px, 6vw, 68px); line-height: 1.04; letter-spacing: -2px; margin: 22px 0 20px; max-width: 900px; }
+  h1 em { font-style: normal; color: var(--green); position: relative; }
+  h1 em::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 12px; background: var(--gold-soft); z-index: -1; }
+  .lead { font-size: 19px; color: var(--ink-2); max-width: 680px; margin: 0 0 32px; }
+  .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 56px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+  .stat b { display: block; font-size: 32px; letter-spacing: -1px; color: var(--green); line-height: 1.1; }
+  .stat span { font-size: 14px; color: var(--muted); }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  .sec-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 32px; }
+  .kicker { font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--gold); letter-spacing: 1px; text-transform: uppercase; }
+  h2 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -1px; margin: 6px 0 0; line-height: 1.15; }
+
+  /* Projects */
+  .projects { display: grid; gap: 28px; }
+  .project { display: grid; grid-template-columns: 1.15fr 1fr; background: var(--card); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
+  .project:nth-child(even) .shot { order: 2; }
+  .shot { background: #eef2ef; position: relative; min-height: 320px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .shot img.cover { width: 100%; height: 100%; object-fit: cover; object-position: top; position: absolute; inset: 0; }
+  .browser { position: absolute; inset: 22px; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 40px -16px rgba(0,0,0,.35); background: #fff; display: flex; flex-direction: column; }
+  .browser .bar { height: 26px; background: #f0eee8; display: flex; align-items: center; gap: 6px; padding: 0 10px; flex: none; }
+  .browser .bar i { width: 9px; height: 9px; border-radius: 50%; background: #d9d4c7; }
+  .browser .bar small { margin-left: 8px; font-size: 11px; color: var(--muted); font-family: "JetBrains Mono", monospace; }
+  .browser img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .appcard { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 30px; }
+  .appcard img { width: 150px; height: 150px; border-radius: 34px; box-shadow: 0 18px 36px -14px rgba(13,92,63,.45); }
+  .playbadge { display: inline-flex; align-items: center; gap: 8px; background: #111; color: #fff; padding: 9px 16px; border-radius: 10px; font-size: 13px; font-weight: 600; text-decoration: none; }
+  .tree { font-family: "JetBrains Mono", monospace; font-size: 13.5px; color: #cfe8db; background: #0f2a20; border-radius: 14px; padding: 22px 26px; line-height: 1.75; width: calc(100% - 44px); box-shadow: 0 20px 40px -16px rgba(0,0,0,.4); }
+  .tree .d { color: var(--gold); } .tree .c { color: #6f9a86; }
+  .body { padding: 34px 36px; display: flex; flex-direction: column; }
+  .tag { font-size: 13px; font-weight: 600; color: var(--gold); }
+  .project h3 { font-size: 26px; letter-spacing: -.6px; margin: 4px 0 10px; line-height: 1.2; }
+  .project p { color: var(--ink-2); margin: 0 0 16px; }
+  .project ul { margin: 0 0 20px; padding: 0; list-style: none; }
+  .project li { position: relative; padding-left: 22px; margin-bottom: 8px; color: var(--ink-2); font-size: 15px; }
+  .project li::before { content: ""; position: absolute; left: 2px; top: 9px; width: 8px; height: 8px; border-radius: 2px; background: var(--green); transform: rotate(45deg); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .chip { font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; background: #eef4f0; color: var(--green); }
+  .links { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; }
+  .metric { display: inline-flex; align-items: baseline; gap: 6px; background: var(--gold-soft); color: #7a5a14; font-weight: 700; padding: 4px 12px; border-radius: 8px; font-size: 14px; margin-bottom: 14px; align-self: flex-start; }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .skill { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
+  .skill h4 { margin: 0 0 12px; font-size: 17px; display: flex; align-items: center; gap: 10px; }
+  .skill h4 span { width: 30px; height: 30px; border-radius: 9px; background: #e3efe8; display: grid; place-items: center; font-size: 15px; }
+  .skill p { margin: 0; color: var(--ink-2); font-size: 15px; }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .about p { color: var(--ink-2); font-size: 17px; margin: 0 0 16px; }
+  .values { display: grid; gap: 14px; }
+  .value { display: flex; gap: 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+  .value b { display: block; margin-bottom: 2px; }
+  .value small { color: var(--muted); font-size: 14.5px; }
+  .num { font-family: "JetBrains Mono", monospace; color: var(--gold); font-weight: 500; }
+
+  /* Contact */
+  .contact { background: var(--green); color: #fff; border-radius: 28px; padding: 64px 56px; position: relative; overflow: hidden; }
+  .contact::after { content: ""; position: absolute; right: -90px; bottom: -140px; width: 380px; height: 380px; border-radius: 50%; border: 56px solid rgba(198,154,58,.35); }
+  .contact h2 { color: #fff; max-width: 640px; }
+  .contact p { color: #cfe4d8; font-size: 18px; max-width: 560px; margin: 14px 0 30px; }
+  .contact .btn-primary { background: var(--gold); color: #1b1404; }
+  .contact .btn-ghost { border-color: rgba(255,255,255,.6); color: #fff; }
+  footer { padding: 34px 0 48px; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+  @media (max-width: 900px) {
+    .project { grid-template-columns: 1fr; }
+    .project:nth-child(even) .shot { order: 0; }
+    .shot { min-height: 260px; }
+    .skills { grid-template-columns: 1fr 1fr; }
+    .about { grid-template-columns: 1fr; gap: 28px; }
+    .stats { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 620px) {
+    .navlinks a:not(.btn) { display: none; }
+    .hero { padding: 48px 0 32px; }
+    .lead { font-size: 17px; }
+    .skills { grid-template-columns: 1fr; }
+    .body { padding: 26px 22px; }
+    .contact { padding: 44px 26px; }
+    section { padding: 52px 0; }
+    .sec-head { flex-direction: column; align-items: start; }
+    .tree { font-size: 11.5px; padding: 18px; width: calc(100% - 28px); }
+    .browser { inset: 14px; }
+    .stat b { font-size: 26px; }
+    .project h3 { font-size: 23px; }
+    .contact .btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mono">AO</span> Abdulhaliim Oko</a>
+    <div class="navlinks">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a class="btn btn-primary btn-sm" href="Abdulhaliim-Ibrahim-Oko-CV.pdf" download>Download CV</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Open to remote roles · full-time, part-time or contract</span>
+    <h1>I build <em>complete</em> mobile &amp; web products, end to end.</h1>
+    <p class="lead">Flutter apps on Google Play, live-video classrooms, and a paid SaaS on Supabase, with payments, maps and any API your product needs. I take a product from the first screen to the store release, and keep it running after launch.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#work">See my work ↓</a>
+      <a class="btn btn-ghost" href="mailto:abdulhalimalghabry@gmail.com">Get in touch</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>1,000+</b><span>downloads on Google Play</span></div>
+      <div class="stat"><b>120+</b><span>students learning on my platform</span></div>
+      <div class="stat"><b>1</b><span>paid SaaS product live</span></div>
+      <div class="stat"><b>3</b><span>channels on one backend: web, Android, Telegram</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="kicker">Selected work</div><h2>Products I've shipped</h2></div>
+    </div>
+
+    <div class="projects">
+
+      <article class="project">
+        <div class="shot">
+          <div class="browser"><div class="bar"><i></i><i></i><i></i><small>zulalacademy.com</small></div><img class="rtl" src="assets/zulal-site.jpg" alt="Zulal Academy website home page" loading="lazy"></div>
+        </div>
+        <div class="body">
+          <span class="tag">EdTech platform · Website + Flutter app</span>
+          <h3>Zulal Academy</h3>
+          <span class="metric">120+ students</span>
+          <p>Online Quran and Arabic academy teaching students across East Africa through live classes.</p>
+          <ul>
+            <li>Live virtual classrooms with LiveKit (WebRTC): video, screen sharing, chat, raise-hand and teacher-granted speaking rights.</li>
+            <li>Student app: one-tap class join, timetable, attendance history, monthly fee payment, instant announcements.</li>
+            <li>Secure token server so only authenticated, enrolled students can join a room.</li>
+          </ul>
+          <div class="chips"><span class="chip">Flutter</span><span class="chip">Firebase</span><span class="chip">LiveKit</span><span class="chip">Node.js</span></div>
+          <div class="links"><a class="btn btn-primary btn-sm" href="https://zulalacademy.com" target="_blank" rel="noopener">Visit site ↗</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot" style="background:#faf6ec">
+          <img class="cover" src="assets/mufarrigh-feature.png" alt="Mufarrigh feature graphic" style="object-fit:contain;object-position:center" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="tag">AI SaaS · Web, Android, Telegram</span>
+          <h3>Mufarrigh</h3>
+          <span class="metric">Paid product</span>
+          <p>Turns audio lessons and YouTube links into edited Arabic text with Quran verses cited from the Mushaf, ready to print as PDF or Word.</p>
+          <ul>
+            <li>Resumable large-file uploads (TUS) with SHA-256 deduplication.</li>
+            <li>Live job progress with Supabase Realtime and automatic recovery of stuck jobs with pg_cron.</li>
+            <li>One backend serving three channels; credit-based pricing tiers.</li>
+            <li>80 automated tests and zero analyzer warnings.</li>
+          </ul>
+          <div class="chips"><span class="chip">Flutter Web (RTL)</span><span class="chip">Supabase</span><span class="chip">Postgres</span><span class="chip">Deno Edge Functions</span></div>
+          <div class="links"><a class="btn btn-primary btn-sm" href="https://mufarrigh.com" target="_blank" rel="noopener">Visit site ↗</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot" style="background:linear-gradient(160deg,#f6efdc,#e9e0c6)">
+          <div class="appcard">
+            <img src="assets/duruus-icon-256.png" alt="Duruus app icon" loading="lazy">
+            <a class="playbadge" href="https://play.google.com/store/apps/details?id=com.aistudio.alhabashilibrary.vksmda" target="_blank" rel="noopener">▶ Google Play</a>
+          </div>
+        </div>
+        <div class="body">
+          <span class="tag">Android app · Google Play</span>
+          <h3>Duruus Sheikh Mohammed</h3>
+          <span class="metric">1,000+ downloads</span>
+          <p>An Islamic audio library that gathers a scholar's lessons and lectures, organized by science and by book.</p>
+          <ul>
+            <li>Search, offline download and background playback with lock-screen and headset controls.</li>
+            <li>Push notifications for new lessons, auto-play next lesson and dark mode.</li>
+            <li>Content managed on Supabase with locked-down write rules and admin roles.</li>
+          </ul>
+          <div class="chips"><span class="chip">Android · Kotlin</span><span class="chip">Supabase</span><span class="chip">Firebase Messaging</span></div>
+          <div class="links"><a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.aistudio.alhabashilibrary.vksmda" target="_blank" rel="noopener">Get it on Google Play ↗</a></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot" style="background:#163a2c">
+          <pre class="tree"><span class="d">abshir/</span>
+├─ <span class="d">apps/</span>
+│  ├─ customer   <span class="c"># Android · iOS · web</span>
+│  ├─ partner    <span class="c"># restaurant app</span>
+│  ├─ rider      <span class="c"># driver app</span>
+│  └─ admin      <span class="c"># ops console</span>
+└─ <span class="d">packages/</span>
+   ├─ core       <span class="c"># entities, rules</span>
+   ├─ data       <span class="c"># repositories</span>
+   ├─ ui         <span class="c"># design system</span>
+   └─ l10n       <span class="c"># strings</span></pre>
+        </div>
+        <div class="body">
+          <span class="tag">Flutter architecture · In development</span>
+          <h3>Abshir Food Delivery</h3>
+          <p>A four-app delivery platform built as a single Flutter monorepo, designed before a line of code was written.</p>
+          <ul>
+            <li>Clean Architecture with Riverpod and GoRouter; apps share domain, data and UI packages.</li>
+            <li>Token-based design system with a code generator and an automated WCAG contrast check.</li>
+            <li>Product spec, data model, API plan and build order documented up front.</li>
+          </ul>
+          <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart workspace</span><span class="chip">Riverpod</span><span class="chip">Firebase</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="kicker">Toolbox</div><h2>What I work with</h2></div></div>
+    <div class="skills">
+      <div class="skill"><h4><span>📱</span>Mobile</h4><p>Flutter, Dart, Riverpod, GoRouter, Android (Kotlin), Play Store releases, push notifications, background audio.</p></div>
+      <div class="skill"><h4><span>🌐</span>Web</h4><p>Flutter Web, React, TypeScript, Tailwind CSS, PWAs, right-to-left (Arabic) interfaces.</p></div>
+      <div class="skill"><h4><span>🗄️</span>Backend</h4><p>Supabase (Postgres, RLS, Edge Functions, Realtime, Storage), Firebase, Node.js, Deno, REST APIs.</p></div>
+      <div class="skill"><h4><span>🎥</span>Real-time</h4><p>LiveKit / WebRTC rooms, permissions changed live from the server, Supabase Realtime streams.</p></div>
+      <div class="skill"><h4><span>🧱</span>Engineering</h4><p>Clean Architecture, monorepos, design systems, automated tests, safe database migrations, Git.</p></div>
+      <div class="skill"><h4><span>🔌</span>Integrations &amp; APIs</h4><p>Online payment gateways, maps &amp; geolocation, push notifications, social sign-in, AI APIs, and any REST or GraphQL API.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="kicker">About</div>
+      <h2>Hi, I'm Abdulhaliim.</h2>
+      <p style="margin-top:18px">I'm a mobile and web developer based in Sharjah, UAE, with 2+ years of shipping real products for real users, from academies in East Africa to students of Islamic knowledge around the world.</p>
+      <p>I'm a native Arabic speaker and currently study Sharia at Al Qasimia University. That gives me an inside view of the EdTech, Islamic and Arabic-first products I love building.</p>
+      <p>I'm looking for a remote team where I can own features end to end and keep learning.</p>
+    </div>
+    <div class="values">
+      <div class="value"><span class="num">01</span><div><b>End-to-end ownership</b><small>Requirements, UI/UX, architecture, backend, release and maintenance.</small></div></div>
+      <div class="value"><span class="num">02</span><div><b>Quality before every release</b><small>Automated tests, analyzer-clean code and safe database migrations.</small></div></div>
+      <div class="value"><span class="num">03</span><div><b>Arabic-first by default</b><small>RTL layouts, Arabic typography and content that feels native to its users.</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:24px">
+  <div class="wrap">
+    <div class="contact">
+      <div class="kicker" style="color:var(--gold-soft)">Let's work together</div>
+      <h2>Have a product to build or a team to join?</h2>
+      <p>I'm open to remote roles: full-time, part-time or contract. The fastest way to reach me is email.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:abdulhalimalghabry@gmail.com">abdulhalimalghabry@gmail.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/abdulhaliim-ibrahim-oko-851bbb386/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-ghost" href="https://github.com/abdulhalimalghabry" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn btn-ghost" href="Abdulhaliim-Ibrahim-Oko-CV.pdf" download>Download CV</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Abdulhaliim Ibrahim Oko</span>
+    <span>Sharjah, UAE · Built with care</span>
+  </div>
+</footer>
+
+</body>
+</html>
