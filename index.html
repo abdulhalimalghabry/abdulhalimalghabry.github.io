@@ -102,6 +102,8 @@
   .metric { display: inline-flex; align-items: baseline; gap: 6px; background: var(--gold-soft); color: #7a5a14; font-weight: 700; padding: 4px 12px; border-radius: 8px; font-size: 14px; margin-bottom: 14px; align-self: flex-start; }
 
   /* Skills */
+  .langs { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px 6px; margin-bottom: 18px; }
+  .langs .chip { font-size: 14px; padding: 7px 16px; }
   .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .skill { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; }
   .skill h4 { margin: 0 0 12px; font-size: 17px; display: flex; align-items: center; gap: 10px; }
@@ -248,7 +250,7 @@
             <li>Push notifications for new lessons, auto-play next lesson and dark mode.</li>
             <li>Content managed on Supabase with locked-down write rules and admin roles.</li>
           </ul>
-          <div class="chips"><span class="chip">Android · Kotlin</span><span class="chip">Supabase</span><span class="chip">Firebase Messaging</span></div>
+          <div class="chips"><span class="chip">Kotlin · Jetpack Compose</span><span class="chip">Media3</span><span class="chip">Supabase</span><span class="chip">Firebase Messaging</span></div>
           <div class="links"><a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.aistudio.alhabashilibrary.vksmda" target="_blank" rel="noopener">Get it on Google Play ↗</a></div>
         </div>
       </article>
@@ -287,12 +289,16 @@
 <section id="skills" style="padding-top:24px">
   <div class="wrap">
     <div class="sec-head"><div><div class="kicker">Toolbox</div><h2>What I work with</h2></div></div>
+    <div class="langs">
+      <div class="kicker" style="margin-bottom:12px">Languages</div>
+      <div class="chips"><span class="chip">Dart</span><span class="chip">Kotlin</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">SQL</span><span class="chip">Python</span></div>
+    </div>
     <div class="skills">
-      <div class="skill"><h4><span>📱</span>Mobile</h4><p>Flutter, Dart, Riverpod, GoRouter, Android (Kotlin), Play Store releases, push notifications, background audio.</p></div>
-      <div class="skill"><h4><span>🌐</span>Web</h4><p>Flutter Web, React, TypeScript, Tailwind CSS, PWAs, right-to-left (Arabic) interfaces.</p></div>
-      <div class="skill"><h4><span>🗄️</span>Backend</h4><p>Supabase (Postgres, RLS, Edge Functions, Realtime, Storage), Firebase, Node.js, Deno, REST APIs.</p></div>
+      <div class="skill"><h4><span>📱</span>Mobile</h4><p>Flutter, Riverpod, GoRouter, native Android with Kotlin and Jetpack Compose (Material 3), Media3 / ExoPlayer, Retrofit, Play Store releases, push notifications, background audio.</p></div>
+      <div class="skill"><h4><span>🌐</span>Web</h4><p>HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Flutter Web, WordPress, PWAs with offline support, responsive and right-to-left (Arabic) interfaces.</p></div>
+      <div class="skill"><h4><span>🗄️</span>Backend &amp; data</h4><p>Supabase (Postgres, RLS, Edge Functions, Realtime, Storage), Firebase (Auth, Firestore, Cloud Functions, Messaging), Node.js, Express, Deno, Prisma, PostgreSQL.</p></div>
       <div class="skill"><h4><span>🎥</span>Real-time</h4><p>LiveKit / WebRTC rooms, permissions changed live from the server, Supabase Realtime streams.</p></div>
-      <div class="skill"><h4><span>🧱</span>Engineering</h4><p>Clean Architecture, monorepos, design systems, automated tests, safe database migrations, Git.</p></div>
+      <div class="skill"><h4><span>🧱</span>Engineering</h4><p>Clean Architecture, monorepos, design systems, automated tests, safe database migrations, Git &amp; GitHub, Android Studio, Gradle, Netlify.</p></div>
       <div class="skill"><h4><span>🔌</span>Integrations &amp; APIs</h4><p>Online payment gateways, maps &amp; geolocation, push notifications, social sign-in, AI APIs, and any REST or GraphQL API.</p></div>
     </div>
   </div>
